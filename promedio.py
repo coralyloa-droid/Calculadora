@@ -1,3 +1,4 @@
+# Promedio escolar
 # Calculadora de promedio escolar de 3 notas
 
 def calcular_promedio(n1, n2, n3):
